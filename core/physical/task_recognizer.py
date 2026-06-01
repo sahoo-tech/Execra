@@ -14,7 +14,9 @@ class Detection(Protocol):
 class TaskRecognizer:
     """Recognize physical task categories from camera-frame signals."""
 
-    COOKING_OBJECTS = {"knife", "bowl", "stove", "pot", "pan"}
+    COOKING_OBJECTS = {"knife", "bowl", "stove", "pot", "pan", 
+        "mixing bowl", "whisk", "baking tray", "oven", 
+        "saucepan", "spatula", "tongs", "cutting board", "strainer"}
     HARDWARE_REPAIR_OBJECTS = {"screwdriver", "wrench", "circuit_board", "wire"}
     FORM_KEYWORDS = ("name:", "date:", "signature", "___")
 
